@@ -1,0 +1,140 @@
+.LoginPage{
+      background: url('images/login_bg.png');
+      background: linear-gradient(rgba(11,11,11,0.5)), url('images/login_bg.png');
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: 100%  120%;
+}
+
+.LoginForm{
+    background-color: rgba(1,32, 93, 0.6);
+    color: white;
+}
+
+.loginbtn {
+  background-color: #821188;  /* purple */
+  border: none;
+  color: white;
+}
+
+.loginbtn:hover {
+  background-color: #38268f;
+}
+
+.Categ{
+  min-height: calc(100vh - 56px);
+   background: linear-gradient(rgba(11,11,11,0.5), rgba(11,11,11,0.5));
+  color:beige;
+}
+
+.nv{
+  font-weight: bold;
+  color:aqua;
+}
+
+.bgdash{
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(11,11,11,0.6), rgba(11,11,11,0.6)),
+    url('/images/dashboard_bg.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+
+.employee_image{
+  width:40px;
+  height:40px;
+  border-radius: 50%;
+}
+
+
+/* ===== Employee Table Styling ===== */
+
+.custom-table {
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.custom-table thead {
+  background: linear-gradient(90deg, #0dcaf0, #0d6efd);
+  color: #000;
+}
+
+.custom-table th {
+  padding: 14px;
+  font-weight: 600;
+}
+
+.custom-table td {
+  padding: 12px;
+  color: #f1f1f1;
+}
+
+.custom-table tbody tr:hover {
+  background-color: rgba(13, 202, 240, 0.15);
+  transition: 0.3s ease;
+}
+
+/* Employee Image */
+.employee_image {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #0dcaf0;
+}
+
+/* Responsive table fix */
+.table-responsive {
+  border-radius: 12px;
+}
+
+
+/* ===== Dashboard Cards ===== */
+
+.dash-card {
+  height: 160px;
+  border-radius: 16px;
+  padding: 25px;
+  text-align: center;
+  color: #fff;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.dash-card h4 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #0dcaf0;
+}
+
+.dash-card h2 {
+  font-size: 38px;
+  font-weight: bold;
+}
+
+/* Hover Effect */
+.dash-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 12px 35px rgba(13, 202, 240, 0.4);
+}
+
+/* Card Colors */
+.admin-card {
+  border-top: 4px solid #6610f2;
+}
+
+.employee-card {
+  border-top: 4px solid #0dcaf0;
+}
+
+.salary-card {
+  border-top: 4px solid #20c997;
+}
